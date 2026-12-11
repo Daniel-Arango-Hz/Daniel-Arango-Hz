@@ -1,18 +1,60 @@
-# 💫 About Me:
-<br>Hello everyone!<br><br>I'm a 21-year-old Colombian programmer, brimming with energy and eager to learn. My passion is to excel in innovative projects and contribute with my creativity and technical skills. Ready to dive into new challenges and make my mark in the digital world!
+# 🧪 Sobre mí
 
+¡Hola! Soy **Daniel Arango**, QA Tester colombiano con más de 2 años de experiencia en pruebas funcionales, de regresión, de APIs y móviles. Me enfoco en prevenir errores antes de que lleguen a producción y en automatizar los flujos que más tiempo consumen.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=drk-v&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=drk-v&theme=vue-dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=drk-v&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+- 🔍 Pruebas funcionales, de regresión, smoke y exploratorias
+- 🤖 Automatización E2E con Python + Selenium y Puppeteer
+- 🔌 Validación de APIs REST con Postman
+- 🧠 Copilot + un MCP de código abierto adaptado para pruebas E2E
+- 🐞 Gestión de defectos en JIRA y Azure DevOps
+- 🎓 Estudiante de Ingeniería en Sistemas (CUN)
+- 📍 Ginebra, Valle del Cauca, Colombia
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=drk-v&limit=5&theme=gruvbox&combine_all_yearly_contributions=true)
+🌐 **Portafolio:** [my-portfolio-lovat-iota.vercel.app](https://my-portfolio-lovat-iota.vercel.app/)
+📫 **Contacto:** [danielarangohernandez02@gmail.com](mailto:danielarangohernandez02@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daniel-hernandez-5618801ab)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=drk-v&icon=1&color=4)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+# 🛠️ Stack de QA
+
+**Automatización**
+
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-40B5A4?style=for-the-badge&logo=puppeteer&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+
+**APIs y móvil**
+
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+
+**Gestión de defectos y entrega**
+
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
+---
+
+# 📈 Resultados QA
+
+Cifras acumuladas entre mayo de 2024 y hoy en Useit Web, trabajando en varios proyectos (Eficacia, Track, PROQC y otros):
+
+| Métrica | Resultado |
+| --- | --- |
+| Casos de prueba ejecutados | 3.230 |
+| Defectos registrados | 1.450 (300 críticos) |
+| Automatizaciones E2E (Python + Selenium) | 50 |
+| Flujos web asistidos con Copilot + MCP | 100 |
+| Reducción de pruebas manuales | 30 % |
+
+---
+
+# 🚀 Proyectos destacados
+
+- **[thehigher-automation-test](https://github.com/Daniel-Arango-Hz/thehigher-automation-test):** pruebas E2E con Python, Selenium y pytest, con Page Objects, esperas explícitas y credenciales por variables de entorno.
+- **Entregables de QA de ejemplo** (plan de pruebas, casos, reportes de bugs y colección de Postman): disponibles en mi [portafolio](https://my-portfolio-lovat-iota.vercel.app/).
+
+---
+
+# 📊 Estadísticas de GitHub
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Daniel-Arango-Hz&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true)
+![Lenguajes](https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-Arango-Hz&theme=vue-dark&hide_border=false&layout=compact)
+
+> *"Calidad, atención al detalle, colaboración y mejora continua."*
