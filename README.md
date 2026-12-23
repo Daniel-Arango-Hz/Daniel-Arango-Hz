@@ -10,7 +10,7 @@
 - 🎓 Estudiante de Ingeniería en Sistemas (CUN)
 - 📍 Ginebra, Valle del Cauca, Colombia
 
-🌐 **Portafolio:** [my-portfolio-lovat-iota.vercel.app](https://my-portfolio-lovat-iota.vercel.app/)
+🌐 **Portafolio:** [my-portfolio-lovat-iota.vercel.app](https://portfolio-daniel-arango.vercel.app)
 📫 **Contacto:** [danielarangohernandez02@gmail.com](mailto:danielarangohernandez02@gmail.com) · [LinkedIn](https://www.linkedin.com/in/daniel-hernandez-5618801ab)
 
 ---
